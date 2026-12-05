@@ -241,16 +241,18 @@ img {
   content: ")";
 }
 
-.research-item .journal {
-  color: var(--color-text-muted);
-  margin-bottom: 6px;
+.research-item .journal,
+.research-item .conference {
+  color: var(--color-text-secondary);
   font-size: 0.9rem;
 }
 
+.research-item .journal {
+  margin-bottom: 6px;
+}
+
 .research-item .conference {
-  color: var(--color-text-secondary);
   margin-top: 6px;
-  font-size: 0.9rem;
 }
 
 .research-item h3 a {
