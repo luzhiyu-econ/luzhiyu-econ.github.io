@@ -13,7 +13,6 @@
       translation: "I study political economy, public economics, and the economics of innovation. I also use text analysis and large language models in empirical research.",
       gesture: "present",
       audio: "/fig/avatar/research.mp3",
-      link: ["/research", "Browse my research"],
     },
     handbook: {
       caption: "我在写一本面向经济学研究者的人工智能手册，介绍怎样用大语言模型做研究。",

@@ -3,7 +3,6 @@
 
   const SECTIONS = {
     home: "sections/home.html",
-    research: "sections/research.html",
     blog: "sections/blog.html",
     software: "sections/software.html",
   };
